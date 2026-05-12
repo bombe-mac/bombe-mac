@@ -41,7 +41,7 @@ export default function Contact() {
         </a>
         <div className="contact-socials reveal" style={{ transitionDelay: "0.1s" }}>
           <a
-            href="[ADD_MY_GITHUB]"
+            href="https://github.com/bombe-mac"
             target="_blank"
             rel="noopener noreferrer"
             className="contact-social-link"
@@ -49,7 +49,7 @@ export default function Contact() {
             GitHub
           </a>
           <a
-            href="[ADD_MY_LINKEDIN]"
+            href="https://www.linkedin.com/in/dev-jatin"
             target="_blank"
             rel="noopener noreferrer"
             className="contact-social-link"
@@ -57,7 +57,7 @@ export default function Contact() {
             LinkedIn
           </a>
           <a
-            href="[ADD_MY_LEETCODE]"
+            href="https://leetcode.com/u/bombe_mac/"
             target="_blank"
             rel="noopener noreferrer"
             className="contact-social-link"

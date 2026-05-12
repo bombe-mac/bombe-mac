@@ -6,7 +6,7 @@ const projects = [
     num: "01",
     title: "Appledore",
     tags: ["Full Stack", "MERN"],
-    year: "2024-2025",
+    year: "2025",
     desc: "Built and deployed a TypeScript MERN platform for categorized link management with JWT auth, bcrypt-secured passwords, Express REST APIs, and Zod validation. Responsive React UI.",
     stack: [
       "React",
@@ -29,7 +29,7 @@ const projects = [
     num: "02",
     title: "BanterRoom",
     tags: ["Real-time", "WebSockets"],
-    year: "2024-2025",
+    year: "2026",
     desc: "Built a scalable real-time chat app with room-based messaging, JWT-secured WebSocket connections, and MongoDB persistence. Integrated a Next.js frontend with an Express backend and Redis pub/sub for concurrency.",
     stack: [
       "Node.js",
@@ -47,9 +47,20 @@ const projects = [
   },
   {
     num: "03",
+    title: "LeetCode Backend",
+    tags: ["WebSockets", "Pub/Sub"],
+    year: "2026",
+    desc: "Designed and implemented a distributed backend architecture simulating asynchronous code submission workflows used in online judges like LeetCode. Built scalable job processing using Redis queues, worker-based execution, Pub/Sub messaging, and WebSocket-driven real-time updates.",
+    stack: ["React.js", "Tailwind CSS", "Appwrite", "Redux Toolkit"],
+    links: [
+      { label: "GitHub ↗", url: "https://github.com/bombe-mac/leetcode-backend" },
+    ],
+  },
+  {
+    num: "04",
     title: "Blog CMS",
     tags: ["Full Stack", "CMS"],
-    year: "2024-2025",
+    year: "2025",
     desc: "Full-stack blog CMS with authentication, CRUD workflows, and global state via Redux Toolkit. Responsive Tailwind UI with Appwrite backend integration.",
     stack: ["React.js", "Tailwind CSS", "Appwrite", "Redux Toolkit"],
     links: [

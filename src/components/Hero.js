@@ -43,8 +43,7 @@ export default function Hero() {
         </div>
 
         <div className="hero-sub" ref={subRef}>
-          <p>Full-stack developer focused on MERN and backend systems.</p>
-          <p>Building real-time apps and scalable platforms with modern web tech.</p>
+          <p>Full-stack engineer focused on scalable web platforms,  real time systems, and seamless user experiences.</p>
         </div>
       </div>
 

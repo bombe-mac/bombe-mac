@@ -4,7 +4,7 @@ import { Analytics } from "@vercel/analytics/next";
 export const metadata = {
   title: "Jatin Nayyar | Full Stack Developer",
   description:
-    "Full-stack developer focused on MERN and backend systems. Building real-time apps and scalable platforms with modern web technologies.",
+    "Full stack developer focused on scalable web platforms, real-time systems, and seamless user experiences.",
   keywords: [
     "Jatin Nayyar",
     "Full Stack Developer",
@@ -17,7 +17,7 @@ export const metadata = {
   openGraph: {
     title: "Jatin Nayyar | Full Stack Developer",
     description:
-      "Full-stack developer focused on MERN and backend systems. Building real-time apps and scalable platforms with modern web technologies.",
+      "Full-stack engineer focused on scalable web platforms, real-time systems, and seamless user experiences.",
     url: "[ADD_MY_PORTFOLIO]",
     type: "website",
   },

@@ -5,7 +5,7 @@
 :root {
   --bg: #000;
   --fg: #fff;
-  --muted: #3a3a3a;
+  --muted: #727272;
   --dim: #1a1a1a;
   --sub: #666;
   --border: rgba(255,255,255,0.08);
@@ -150,7 +150,7 @@ section { padding: 120px 48px; }
 
 .section-meta {
   font-family: var(--font-mono);
-  font-size: 10px;
+  font-size: 14px;
   letter-spacing: 0.25em;
   color: var(--muted);
   text-transform: uppercase;
@@ -337,7 +337,7 @@ section { padding: 120px 48px; }
 }
 .about-label {
   font-family: var(--font-mono);
-  font-size: 11px;
+  font-size: 12px;
   letter-spacing: 0.15em;
   color: var(--muted);
   text-transform: uppercase;
@@ -548,14 +548,14 @@ section { padding: 120px 48px; }
 .timeline-item:first-child { border-top: 1px solid var(--border); }
 .timeline-year {
   font-family: var(--font-mono);
-  font-size: 11px;
+  font-size: 12px;
   letter-spacing: 0.12em;
   color: var(--muted);
   margin-bottom: 4px;
 }
 .timeline-type {
   font-family: var(--font-mono);
-  font-size: 9px;
+  font-size: 10px;
   letter-spacing: 0.15em;
   color: var(--muted);
   text-transform: uppercase;

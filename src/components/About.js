@@ -49,7 +49,7 @@ export default function About() {
           </p>
           <div className="stats-row">
             <div className="stat-item reveal" style={{ transitionDelay: "0.15s" }}>
-              <div className="stat-num" data-count="3">
+              <div className="stat-num" data-count="5">
                 0
               </div>
               <div className="stat-label">Projects</div>
