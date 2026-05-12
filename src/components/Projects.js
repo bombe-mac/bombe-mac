@@ -21,8 +21,8 @@ const projects = [
       "Render",
     ],
     links: [
-      { label: "GitHub ↗", url: "[ADD_APPLEDORE_GITHUB]" },
-      { label: "Live Demo ↗", url: "[ADD_APPLEDORE_DEMO]" },
+      { label: "GitHub ↗", url: "https://github.com/bombe-mac/appledore" },
+      { label: "Live Demo ↗", url: "https://appledore.jatinnayyar.dev/" },
     ],
   },
   {
@@ -41,8 +41,8 @@ const projects = [
       "JWT",
     ],
     links: [
-      { label: "GitHub ↗", url: "[ADD_BANTERROOM_GITHUB]" },
-      { label: "Live Demo ↗", url: "[ADD_BANTERROOM_DEMO]" },
+      { label: "GitHub ↗", url: "https://github.com/bombe-mac/BanterRoom" },
+      { label: "Live Demo ↗", url: "https://banterroom.jatinnayyar.dev/" },
     ],
   },
   {
@@ -64,8 +64,7 @@ const projects = [
     desc: "Full-stack blog CMS with authentication, CRUD workflows, and global state via Redux Toolkit. Responsive Tailwind UI with Appwrite backend integration.",
     stack: ["React.js", "Tailwind CSS", "Appwrite", "Redux Toolkit"],
     links: [
-      { label: "GitHub ↗", url: "[ADD_BLOGCMS_GITHUB]" },
-      { label: "Live Demo ↗", url: "[ADD_BLOGCMS_DEMO]" },
+      { label: "GitHub ↗", url: "https://github.com/bombe-mac/My-Blogs" },
     ],
   },
 ];
