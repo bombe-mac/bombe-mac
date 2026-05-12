@@ -51,7 +51,7 @@ const projects = [
     tags: ["WebSockets", "Pub/Sub"],
     year: "2026",
     desc: "Designed and implemented a distributed backend architecture simulating asynchronous code submission workflows used in online judges like LeetCode. Built scalable job processing using Redis queues, worker-based execution, Pub/Sub messaging, and WebSocket-driven real-time updates.",
-    stack: ["React.js", "Tailwind CSS", "Appwrite", "Redux Toolkit"],
+    stack: ["Pub/SUb", "Websockets", "Distributed workers"],
     links: [
       { label: "GitHub ↗", url: "https://github.com/bombe-mac/leetcode-backend" },
     ],
