@@ -1,57 +1,215 @@
+<div align="center">
+
 # Jatin Nayyar
 
-Full-stack developer focused on MERN and backend systems. Building real-time apps and scalable platforms with modern web technologies.
+### Full-Stack Developer • Backend Engineer • AI Builder
 
-## Links
-- Email: jatin.n24@iiits.in
-- LinkedIn: [ADD_MY_LINKEDIN]
-- GitHub: [ADD_MY_GITHUB]
-- LeetCode: [ADD_MY_LEETCODE]
-- Portfolio: [ADD_MY_PORTFOLIO]
+<img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=28&duration=2500&pause=800&color=FFFFFF&center=true&vCenter=true&width=900&lines=Building+Scalable+Backend+Systems;Real-Time+Applications+with+Redis+%26+WebSockets;MERN+Stack+Developer;Exploring+AI+%26+Distributed+Systems;Turning+Ideas+Into+Production-Ready+Products" />
 
-## Education
-- B.Tech in Computer Science and Engineering, Indian Institute of Information Technology, Sri City (2024 - Present)
-- GPA: 8.65/10
+<br/>
 
-## Experience
-- Application Development Core, Google Developer Groups (GDG) - IIIT Sri City (Sep 2025 - Present)
-  - Contributing to the design and development of web applications under GDG initiatives
-  - Conducted a Git & GitHub workshop for juniors
-  - Collaborating on technical sessions and workshops
-- Web Development Core, IOTA Projects Club - IIIT Sri City (Sep 2025 - Present)
-  - Leading practical web development projects
-  - Building responsive applications using the MERN stack and related frameworks
+<img src="https://komarev.com/ghpvc/?username=yourusername&style=for-the-badge&color=000000" />
 
-## Projects
-### Appledore
-- Built and deployed a TypeScript MERN platform for categorized link management
-- Implemented JWT authentication and bcrypt-secured passwords
-- Built REST APIs with Express and added Zod validation
-- Responsive React frontend
-- Tech: React, Node.js, Express, MongoDB, JWT, Zod, Bcrypt, TypeScript, Vercel, Render
-- GitHub: [ADD_APPLEDORE_GITHUB]
-- Live Demo: [ADD_APPLEDORE_DEMO]
+</div>
 
-### BanterRoom
-- Scalable real-time chat application with room-based messaging
-- JWT-secured WebSocket connections and MongoDB persistence
-- Integrated Next.js frontend with Express backend
-- Redis pub/sub for concurrent users
-- Tech: Node.js, Express, Next.js, WebSockets, Redis Pub/Sub, MongoDB, JWT
-- GitHub: [ADD_BANTERROOM_GITHUB]
-- Live Demo: [ADD_BANTERROOM_DEMO]
+---
 
-### Blog CMS
-- Full-stack blog CMS with authentication and CRUD operations
-- Global state management using Redux Toolkit
-- Responsive Tailwind UI with Appwrite backend integration
-- Tech: React.js, Tailwind CSS, Appwrite, Redux Toolkit
-- GitHub: [ADD_BLOGCMS_GITHUB]
-- Live Demo: [ADD_BLOGCMS_DEMO]
+<div align="center">
 
-## Skills
-- Languages: C, C++, Java, Python, JavaScript, TypeScript
-- Frontend: React.js, Next.js, Redux Toolkit, Zustand, Tailwind CSS
-- Backend: Node.js, Express.js, REST APIs, WebSockets, Redis, JWT, Bcrypt, Zod
-- Databases: MongoDB, PostgreSQL, MySQL
-- Tools: Git, GitHub, Docker, Postman
+## ⚡ About Me
+
+</div>
+
+```ts
+class Developer {
+  name = "Jatin Nayyar"
+
+  role = [
+    "Full-Stack Developer",
+    "Backend Engineer",
+    "AI Enthusiast"
+  ]
+
+  stack = {
+    frontend: [
+      "React",
+      "Next.js",
+      "TailwindCSS"
+    ],
+
+    backend: [
+      "Node.js",
+      "Express",
+      "Redis",
+      "WebSockets"
+    ],
+
+    databases: [
+      "MongoDB",
+      "PostgreSQL",
+      "MySQL"
+    ]
+  }
+
+  interests = [
+    "Distributed Systems",
+    "Scalable Architecture",
+    "Real-Time Infrastructure",
+    "AI-Powered Applications"
+  ]
+}
+```
+
+---
+
+<div align="center">
+
+# 🛠 Tech Arsenal
+
+<img src="https://skillicons.dev/icons?i=c,cpp,java,python,javascript,typescript" />
+<br/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,redux,tailwind" />
+<br/>
+<img src="https://skillicons.dev/icons?i=redis,mongodb,postgres,mysql,docker,git" />
+
+</div>
+
+---
+
+<div align="center">
+
+# 🚀 Featured Projects
+
+</div>
+
+<table>
+<tr>
+<td width="50%">
+
+## 🧠 BanterRoom
+
+Real-time chat infrastructure built with:
+
+- WebSockets
+- Redis Pub/Sub
+- JWT Authentication
+- MongoDB Persistence
+
+```bash
+Scaling concurrent users in real-time
+```
+
+</td>
+
+<td width="50%">
+
+## ⚡ LeetCode Backend Clone
+
+Distributed code execution architecture:
+
+```txt
+Client
+  ↓
+Express API
+  ↓
+Redis Queue
+  ↓
+Workers
+  ↓
+Pub/Sub
+  ↓
+WebSocket
+```
+
+- Async job processing
+- Distributed workers
+- Real-time execution updates
+- Horizontally scalable
+
+</td>
+</tr>
+
+<tr>
+<td width="50%">
+
+## 🍎 Appledore
+
+Secure MERN platform for categorized link management.
+
+- JWT Authentication
+- Zod Validation
+- TypeScript Backend
+- Responsive UI
+
+</td>
+
+<td width="50%">
+
+## ✍️ Blog CMS
+
+Modern CMS platform with:
+
+- Authentication
+- CRUD Operations
+- Redux Toolkit
+- Appwrite Backend
+
+</td>
+</tr>
+</table>
+
+---
+
+<div align="center">
+
+# 📈 GitHub Analytics
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=yourusername&show_icons=true&theme=github_dark&hide_border=true&bg_color=000000" />
+
+<img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=yourusername&theme=github-dark&hide_border=true&background=000000" />
+
+<br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=yourusername&theme=github-compact&hide_border=true&bg_color=000000" />
+
+</div>
+
+---
+
+<div align="center">
+
+# 🌐 Connect With Me
+
+<a href="https://github.com/yourusername">
+  <img src="https://skillicons.dev/icons?i=github" />
+</a>
+
+<a href="https://linkedin.com/in/yourlinkedin">
+  <img src="https://skillicons.dev/icons?i=linkedin" />
+</a>
+
+<a href="mailto:yourmail@gmail.com">
+  <img src="https://skillicons.dev/icons?i=gmail" />
+</a>
+
+<a href="https://leetcode.com/yourleetcode">
+  <img src="https://cdn.simpleicons.org/leetcode/white" height="48" />
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+## ⚔️ Philosophy
+
+> Build fast.  
+> Scale smart.  
+> Keep shipping.
+
+<br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=140&color=000000&section=footer"/>
+
+</div>
